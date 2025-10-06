@@ -39,6 +39,11 @@ This project uses **Machine Learning (Random Forest)** to predict the **alert le
 | `earthquick prediction data ML.csv` | Dataset used for training |
 
 ---
+
+
+<img width="1912" height="1021" alt="earthquick" src="https://github.com/user-attachments/assets/c56b8886-46c8-4b6e-91ef-e7401a751098" />
+
+
 🧰 Tech Stack
 Python 3.10+
 pandas, numpy
@@ -50,5 +55,6 @@ joblib
 ### 1️⃣ Install dependencies
 ```bash
 python -m pip install pandas numpy matplotlib seaborn scikit-learn joblib
+
 
 
